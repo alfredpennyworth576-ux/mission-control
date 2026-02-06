@@ -1,0 +1,1 @@
+npx convex run tasks:listByCycle "{\"cycleId\":\"$CYCLE_ID\"}"

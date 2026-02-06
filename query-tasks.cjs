@@ -1,0 +1,15 @@
+const { ConvexHttpClient } = require("convex");
+
+// Use the deployment URL
+const client = new ConvexHttpClient("https://veracious-chihuahua-761.convex.cloud");
+
+async function main() {
+  try {
+    const tasks = await client.query("tasks:listOpenByAssignee", { assignedAgentId: "lucius" });
+    console.log(JSON.stringify(tasks, null, 2));
+  } catch (error) {
+    console.error("Error:", error.message);
+  }
+}
+
+main();
