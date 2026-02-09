@@ -8,7 +8,11 @@
  * @module
  */
 
+import type * as adminAuth from "../adminAuth.js";
+import type * as adminTasks from "../adminTasks.js";
 import type * as agents from "../agents.js";
+import type * as brainTwoActions from "../brainTwoActions.js";
+import type * as brainTwoTasks from "../brainTwoTasks.js";
 import type * as cleanup from "../cleanup.js";
 import type * as comments from "../comments.js";
 import type * as cycles from "../cycles.js";
@@ -28,7 +32,11 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  adminAuth: typeof adminAuth;
+  adminTasks: typeof adminTasks;
   agents: typeof agents;
+  brainTwoActions: typeof brainTwoActions;
+  brainTwoTasks: typeof brainTwoTasks;
   cleanup: typeof cleanup;
   comments: typeof comments;
   cycles: typeof cycles;
